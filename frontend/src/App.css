@@ -1,0 +1,302 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+  max-width: 1050px;
+  margin: 45px auto;
+  padding: 35px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #818cf8;
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #f1f5f9;
+  font-size: 23px;
+  margin-top: 30px;
+  margin-bottom: 18px;
+}
+
+h3 {
+  color: #a5b4fc;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+/* Login Section */
+.login-box {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 35px;
+  text-align: center;
+  background: #273449;
+  border: 1px solid #475569;
+  border-radius: 16px;
+}
+
+.login-box h2 {
+  margin-top: 0;
+  font-size: 26px;
+}
+
+/* Input Fields */
+input,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+}
+
+textarea {
+  min-height: 150px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* Buttons */
+button {
+  padding: 11px 19px;
+  margin: 6px 5px 6px 0;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6366f1, #818cf8);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.3);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+button:disabled {
+  background: #475569;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Logout Button */
+.container>button:first-of-type {
+  display: block;
+  margin-left: auto;
+  background: #dc2626;
+}
+
+.container>button:first-of-type:hover {
+  background: #b91c1c;
+}
+
+/* Blog Cards */
+.blog-card {
+  padding: 24px;
+  margin: 18px 0;
+  background: #273449;
+  border: 1px solid #3b4b63;
+  border-radius: 13px;
+  transition: transform 0.2s, border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.blog-card:hover {
+  transform: translateY(-3px);
+  border-color: #818cf8;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+}
+
+.blog-card h3 {
+  margin-bottom: 12px;
+}
+
+.blog-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-bottom: 18px;
+}
+
+/* Individual Blog Buttons */
+.blog-card button {
+  font-size: 13px;
+  padding: 9px 16px;
+}
+
+.blog-card button:nth-of-type(1) {
+  background: #0891b2;
+}
+
+.blog-card button:nth-of-type(2) {
+  background: #d97706;
+}
+
+.blog-card button:nth-of-type(3) {
+  background: #dc2626;
+}
+
+/* Search Section */
+input[placeholder="Search blogs..."] {
+  margin: 5px 0 20px;
+  padding: 15px 18px;
+}
+
+/* Form */
+form {
+  padding: 25px;
+  background: #273449;
+  border: 1px solid #3b4b63;
+  border-radius: 13px;
+}
+
+form button[type="submit"] {
+  background: #4f46e5;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 18px;
+  background: #273449;
+  border-radius: 10px;
+}
+
+.pagination span {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+/* Error Message */
+.error {
+  padding: 13px 16px;
+  color: #fecaca;
+  background: rgba(220, 38, 38, 0.15);
+  border: 1px solid #dc2626;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Blog Details Modal */
+.modal {
+  padding: 30px;
+  margin-top: 25px;
+  background: #273449;
+  border: 1px solid #818cf8;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal h2 {
+  color: #a5b4fc;
+  margin-top: 0;
+}
+
+.modal p {
+  color: #cbd5e1;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    margin: 15px;
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .blog-card {
+    padding: 18px;
+  }
+
+  .pagination {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 10px;
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  button {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  .blog-card button {
+    margin: 4px 2px;
+  }
+
+  .login-box {
+    padding: 22px;
+    margin: 35px auto;
+  }
+
+  form {
+    padding: 16px;
+  }
+}
